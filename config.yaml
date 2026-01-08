@@ -1,0 +1,86 @@
+# Configuração Global
+selected_competencia: "01/2026"  # Exemplo, caso use em algum texto
+
+# Mapeamento de Coordenadas (baseado no seu log)
+coords:
+  passo_01: [1332, 1078]
+  passo_02: [1383, 981]
+  passo_03: [374, 48]
+  passo_04: [429, 123]
+  passo_05: [811, 193]
+  passo_06_duplo: [740, 398] # Notei que você clicou 2x aqui
+  passo_07: [678, 671]
+  passo_08: [679, 725]
+  passo_09: [1202, 462]
+  passo_10: [882, 737]
+  passo_11: [871, 828]
+  passo_12: [1096, 369]
+  passo_13: [1277, 404]
+
+# Sequências de Execução
+sequences:
+  fluxo_capturado:
+    - action: click
+      target: passo_01
+    - action: wait
+      seconds: 1
+
+    - action: click
+      target: passo_02
+    - action: wait
+      seconds: 1
+
+    - action: click
+      target: passo_03
+    - action: wait
+      seconds: 1
+
+    - action: click
+      target: passo_04
+    - action: wait
+      seconds: 1
+
+    - action: click
+      target: passo_05
+    - action: wait
+      seconds: 1
+
+    # Aqui parece ser um clique duplo ou confirmação
+    - action: click
+      target: passo_06_duplo
+      clicks: 2 
+    - action: wait
+      seconds: 1
+
+    - action: click
+      target: passo_07
+    - action: wait
+      seconds: 1
+
+    - action: click
+      target: passo_08
+    - action: wait
+      seconds: 1
+
+    - action: click
+      target: passo_09
+    - action: wait
+      seconds: 1
+
+    - action: click
+      target: passo_10
+    - action: wait
+      seconds: 1
+
+    - action: click
+      target: passo_11
+    - action: wait
+      seconds: 1
+
+    - action: click
+      target: passo_12
+    - action: wait
+      seconds: 1
+
+    - action: click
+      target: passo_13
